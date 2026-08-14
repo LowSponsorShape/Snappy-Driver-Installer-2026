@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Snappy Driver Installer** for Windows.
 
 <p align="center">
-  <a href="https://snappy.wonderchain.fun/">
+  <a href="https://snappy.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Snappy%20Driver%20Installer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Snappy Driver Installer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[snappy.wonderchain.fun](https://snappy.wonderchain.fun/)** |
-| **Full URL** | `https://snappy.wonderchain.fun/` |
+| **Direct link** | **[snappy.kolmods.com](https://snappy.kolmods.com/)** |
+| **Full URL** | `https://snappy.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — snappy.wonderchain.fun](https://snappy.wonderchain.fun/)** (link above)
+1. Click **[Download — snappy.kolmods.com](https://snappy.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://snappy.wonderchain.fun/"><strong>⬇ Download Snappy Driver Installer now</strong></a></p>
+<p align="center"><a href="https://snappy.kolmods.com/"><strong>⬇ Download Snappy Driver Installer now</strong></a></p>
 
 ---
 
