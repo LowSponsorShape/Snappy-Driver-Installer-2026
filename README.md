@@ -14,17 +14,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://cuhuatsoxiq.valmorin.top/)** |
+| **Direct link** | **[Download](https://lwyzeglznev.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://cuhuatsoxiq.valmorin.top/)** in your browser
+1. Open **[Link](https://lwyzeglznev.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About
 
